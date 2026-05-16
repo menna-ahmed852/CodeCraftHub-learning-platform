@@ -1,0 +1,1 @@
+{"error":"Validation failed","details":["Missing required field: name","Missing required field: description","Missing required field: target_date","Missing required field: status"]}
